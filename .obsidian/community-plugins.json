@@ -1,5 +1,4 @@
 [
-  "obsidian-icons-plugin",
   "obsidian-latex-suite",
   "url-into-selection",
   "quick-latex",
@@ -8,5 +7,6 @@
   "obsidian-text-format",
   "colored-text",
   "iconic",
-  "pdf-plus"
+  "pdf-plus",
+  "themed-discord-rpc"
 ]

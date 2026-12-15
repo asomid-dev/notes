@@ -1,0 +1,14 @@
+{
+  "showVaultName": true,
+  "showCurrentFileName": true,
+  "showFolderName": false,
+  "showConnectionTimer": false,
+  "showPopups": true,
+  "customVaultName": "",
+  "showFileExtension": true,
+  "useLoadedTime": false,
+  "connectOnStart": true,
+  "autoHideStatusBar": true,
+  "privacyMode": false,
+  "themeStyle": "catppuccin-mocha"
+}
