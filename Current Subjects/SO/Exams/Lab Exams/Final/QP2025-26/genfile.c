@@ -79,7 +79,7 @@ void child2(int pipefd[2]){
     close(fd_ff);
 
     execlp("./catbuf", "catbuf", "5", (char *)NULL);
-    error_y_exit("execl");
+    error_y_exit("execlp");
 }
 
 void child3(int pipefd[2], char* fname){
@@ -88,12 +88,12 @@ void child3(int pipefd[2], char* fname){
 
         int fd_ff = open("ff", O_RDONLY);
         if (fd_ff == -1) {
-            error_y_exit("open ff read");
+            error_y_exit("open");
         }
 
         int fd_out = open(fname, O_WRONLY | O_CREAT | O_TRUNC, S_IRUSR | S_IWUSR);
         if (fd_out == -1) {
-            error_y_exit("open output file");
+            error_y_exit("open");
         }
 
         int val;
@@ -109,7 +109,7 @@ void child3(int pipefd[2], char* fname){
         }
 
         if (n_read == -1) {
-            error_y_exit("read ff");
+            error_y_exit("read");
         }
 
         close(fd_ff);
