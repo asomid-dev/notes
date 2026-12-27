@@ -1,0 +1,35 @@
+<h1 id="tiny-bishops">Tiny bishops</h1>
+<p>Consider an
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>×</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">n \times m</annotation></semantics></math>
+chess board, where some cells are legal and some are prohibited. You
+have many small bishops, so tiny that an unbounded number of them fit in
+every cell. As expected, bishops can only move diagonally. For every
+given board description, tell if there is a way to (repeatedly) move as
+many bishops as needed, never passing a prohibited cell, so that
+eventually all the legal cells have the same number of bishops.</p>
+<h2 class="unnumbered" id="input">Input</h2>
+<p>Input begins with a number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t \ge 0</annotation></semantics></math>,
+followed by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+cases. Every case begins with the number of rows
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+and the number of columns
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>.
+Follow
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+lines, each with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> items
+separated with spaces. Prohibited cells are marked with an
+‘<code>X</code>’. For legal cells, its initial number of bishops is
+given. No cell has more than 1000 bishops. Assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>n</mi><mo>,</mo><mi>m</mi><mo>≤</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">1 \le n, m \le 100</annotation></semantics></math>.</p>
+<h2 class="unnumbered" id="output">Output</h2>
+<p>For every case, print its number followed by “<code>yes</code>” or
+“<code>no</code>”, depending on whether it is possible to move the
+bishops so that eventually all the legal cells have the same number.</p>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Salvador Roura</p>
+<p><span>Generation:</span> 2026-01-25T11:15:01.540Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

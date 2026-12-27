@@ -1,0 +1,54 @@
+<h1 id="two-coins-of-each-kind-1">Two coins of each kind (1)</h1>
+<p>Given a natural number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+different coin values
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mi>…</mi><msub><mi>c</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">c_1 \ldots
+c_n</annotation></semantics></math>, compute in how many ways it is
+possible to achieve change
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+by using each value at most twice. Here, two coins with the same value
+are considered different.</p>
+<p>For example, if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x = 4</annotation></semantics></math>
+and the available values are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>,
+then there are three ways to achieve it:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><msup><mn>1</mn><mo>′</mo></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1 + 1&#39; + 2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><msup><mn>1</mn><mo>′</mo></msup><mo>+</mo><msup><mn>2</mn><mo>′</mo></msup></mrow><annotation encoding="application/x-tex">1 + 1&#39; + 2&#39;</annotation></semantics></math>,
+and also
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><msup><mn>2</mn><mo>′</mo></msup></mrow><annotation encoding="application/x-tex">2 + 2&#39;</annotation></semantics></math>.</p>
+<h2 class="unnumbered" id="input">Input</h2>
+<p>Input consists of several cases. Every case begins with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+followed by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mi>…</mi><msub><mi>c</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">c_1 \ldots c_n</annotation></semantics></math>.
+Assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>n</mi><mo>≤</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">1 \le n \le 20</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><msub><mi>c</mi><mi>i</mi></msub><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">1 \le c_i \le x \le 1000</annotation></semantics></math>,
+and that all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>i</mi></msub><annotation encoding="application/x-tex">c_i</annotation></semantics></math>
+are different.</p>
+<h2 class="unnumbered" id="output">Output</h2>
+<p>For every case print, in lexicographic order, all possible ways to
+exactly achieve change
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+by using each value at most twice. Print every solution with its values
+sorted from small to big. In doing that, assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>&lt;</mo><msup><mn>1</mn><mo>′</mo></msup><mo>&lt;</mo><mn>2</mn><mo>&lt;</mo><msup><mn>2</mn><mo>′</mo></msup><mo>&lt;</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">1 &lt; 1&#39; &lt; 2 &lt; 2&#39; &lt; \ldots</annotation></semantics></math>.
+Use “<code>1p</code>” to print
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>1</mn><mo>′</mo></msup><annotation encoding="application/x-tex">1&#39;</annotation></semantics></math>,
+etcetera. Print a line with 10 dashes at the end of every case.</p>
+<h2 class="unnumbered" id="hint">Hint</h2>
+<p>A simply pruned backtracking should be enough.</p>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Unknown<br />
+<span>Translator:</span> Albert Atserias</p>
+<p><span>Generation:</span> 2026-01-25T11:11:57.145Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

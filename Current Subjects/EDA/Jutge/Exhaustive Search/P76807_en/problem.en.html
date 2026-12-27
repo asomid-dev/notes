@@ -1,0 +1,103 @@
+<h1 id="sudoku">Sudoku</h1>
+<p>Sudoku is a phenomenon all over the world. This addictive logic game,
+originated in the U.K. and popularized in Japan, has spread across the
+globe. The puzzles are now syndicated daily in newspapers in Australia,
+Germany, Scandinavia, … even Mireia is addicted to it!</p>
+<p>The rules are easy: You are given a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mo>×</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">9\times 9</annotation></semantics></math>
+grid with some numbers in it, and you should fill in the grid so that
+every row, every column and every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">3\times3</annotation></semantics></math>
+box contains the numbers from 1 to 9. For instance, the puzzle on the
+left has as unique solution the grid on the right:</p>
+<div class="center">
+<div class="pspicture">
+<p>(9,9) (0,0)(0,9) (1,0)(1,9) (2,0)(2,9) (3,0)(3,9) (4,0)(4,9)
+(5,0)(5,9) (6,0)(6,9) (7,0)(7,9) (8,0)(8,9) (9,0)(9,9)</p>
+<p>(0,0)(9,0) (0,1)(9,1) (0,2)(9,2) (0,3)(9,3) (0,4)(9,4) (0,5)(9,5)
+(0,6)(9,6) (0,7)(9,7) (0,8)(9,8) (0,9)(9,9)</p>
+<p>(0.5,0.5)<span>4</span> (2.5,0.5)<span>5</span>
+(3.5,0.5)<span>6</span></p>
+<p>(1.5,1.5)<span>2</span> (2.5,1.5)<span>9</span>
+(3.5,1.5)<span>1</span></p>
+<p>(4.5,2.5)<span>7</span> (5.5,2.5)<span>5</span>
+(8.5,2.5)<span>8</span></p>
+<p>(2.5,3.5)<span>6</span> (3.5,3.5)<span>4</span>
+(4.5,3.5)<span>2</span></p>
+<p>(1.5,4.5)<span>4</span> (2.5,4.5)<span>8</span>
+(6.5,4.5)<span>5</span> (7.5,4.5)<span>6</span></p>
+<p>(4.5,5.5)<span>6</span> (5.5,5.5)<span>1</span>
+(6.5,5.5)<span>8</span></p>
+<p>(0.5,6.5)<span>1</span> (3.5,6.5)<span>9</span>
+(4.5,6.5)<span>3</span></p>
+<p>(5.5,7.5)<span>6</span> (6.5,7.5)<span>4</span>
+(7.5,7.5)<span>5</span></p>
+<p>(5.5,8.5)<span>2</span> (6.5,8.5)<span>3</span>
+(8.5,8.5)<span>7</span></p>
+</div>
+<div class="pspicture">
+<p>(9,9) (0,0)(0,9) (1,0)(1,9) (2,0)(2,9) (3,0)(3,9) (4,0)(4,9)
+(5,0)(5,9) (6,0)(6,9) (7,0)(7,9) (8,0)(8,9) (9,0)(9,9)</p>
+<p>(0,0)(9,0) (0,1)(9,1) (0,2)(9,2) (0,3)(9,3) (0,4)(9,4) (0,5)(9,5)
+(0,6)(9,6) (0,7)(9,7) (0,8)(9,8) (0,9)(9,9)</p>
+<p>(0.5,0.5)<span>4</span> (1.5,0.5)<span>7</span>
+(2.5,0.5)<span>5</span> (3.5,0.5)<span>6</span> (4.5,0.5)<span>8</span>
+(5.5,0.5)<span>9</span> (6.5,0.5)<span>1</span> (7.5,0.5)<span>3</span>
+(8.5,0.5)<span>2</span></p>
+<p>(0,1)<span> (0.5,0.5)<span>8</span> (1.5,0.5)<span>2</span>
+(2.5,0.5)<span>9</span> (3.5,0.5)<span>1</span> (4.5,0.5)<span>4</span>
+(5.5,0.5)<span>3</span> (6.5,0.5)<span>6</span> (7.5,0.5)<span>7</span>
+(8.5,0.5)<span>5</span> </span></p>
+<p>(0,2)<span> (0.5,0.5)<span>6</span> (1.5,0.5)<span>3</span>
+(2.5,0.5)<span>1</span> (3.5,0.5)<span>2</span> (4.5,0.5)<span>7</span>
+(5.5,0.5)<span>5</span> (6.5,0.5)<span>9</span> (7.5,0.5)<span>4</span>
+(8.5,0.5)<span>8</span> </span></p>
+<p>(0,3)<span> (0.5,0.5)<span>5</span> (1.5,0.5)<span>1</span>
+(2.5,0.5)<span>6</span> (3.5,0.5)<span>4</span> (4.5,0.5)<span>2</span>
+(5.5,0.5)<span>8</span> (6.5,0.5)<span>7</span> (7.5,0.5)<span>9</span>
+(8.5,0.5)<span>3</span> </span></p>
+<p>(0,4)<span> (0.5,0.5)<span>2</span> (1.5,0.5)<span>4</span>
+(2.5,0.5)<span>8</span> (3.5,0.5)<span>3</span> (4.5,0.5)<span>9</span>
+(5.5,0.5)<span>7</span> (6.5,0.5)<span>5</span> (7.5,0.5)<span>6</span>
+(8.5,0.5)<span>1</span> </span></p>
+<p>(0,5)<span> (0.5,0.5)<span>7</span> (1.5,0.5)<span>9</span>
+(2.5,0.5)<span>3</span> (3.5,0.5)<span>5</span> (4.5,0.5)<span>6</span>
+(5.5,0.5)<span>1</span> (6.5,0.5)<span>8</span> (7.5,0.5)<span>2</span>
+(8.5,0.5)<span>4</span> </span></p>
+<p>(0,6)<span> (0.5,0.5)<span>1</span> (1.5,0.5)<span>5</span>
+(2.5,0.5)<span>7</span> (3.5,0.5)<span>9</span> (4.5,0.5)<span>3</span>
+(5.5,0.5)<span>4</span> (6.5,0.5)<span>2</span> (7.5,0.5)<span>8</span>
+(8.5,0.5)<span>6</span> </span></p>
+<p>(0,7)<span> (0.5,0.5)<span>3</span> (1.5,0.5)<span>8</span>
+(2.5,0.5)<span>2</span> (3.5,0.5)<span>7</span> (4.5,0.5)<span>1</span>
+(5.5,0.5)<span>6</span> (6.5,0.5)<span>4</span> (7.5,0.5)<span>5</span>
+(8.5,0.5)<span>9</span> </span></p>
+<p>(0,8)<span> (0.5,0.5)<span>9</span> (1.5,0.5)<span>6</span>
+(2.5,0.5)<span>4</span> (3.5,0.5)<span>8</span> (4.5,0.5)<span>5</span>
+(5.5,0.5)<span>2</span> (6.5,0.5)<span>3</span> (7.5,0.5)<span>1</span>
+(8.5,0.5)<span>7</span> </span></p>
+</div>
+</div>
+<p>Write a program to solve Sudoku puzzles. Your program will be tested
+against Sudokus that have appeared in some newspapers. These are
+guaranteed to have a unique solution.</p>
+<h2 class="unnumbered" id="input">Input</h2>
+<p>Input begins with a line with a number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n \ge 1</annotation></semantics></math>.
+Follow
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+Sudokus, each one consisting of nine lines, each one with nine
+space-separated characters, which are digits from 1 to 9 and dots. The
+latter indicate cells that are still empty. There is a blank line before
+every puzzle.</p>
+<h2 class="unnumbered" id="output">Output</h2>
+<p>Print the solutions using the same format as in the input: First,
+print
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+on a line. For each puzzle, print nine lines, each with nine digits
+separated by spaces. Print a blank line before every solution.</p>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Jordi Petit</p>
+<p><span>Generation:</span> 2026-01-25T11:54:59.676Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

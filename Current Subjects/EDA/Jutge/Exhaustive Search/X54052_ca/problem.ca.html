@@ -1,0 +1,105 @@
+<h1 id="completant-cadenes-dadn">Completant cadenes d’ADN</h1>
+<p>Una cadena d’ADN es pot veure com dues paraules de la mateixa
+longitud formades amb els símbols <code>’A’</code>, <code>’C’</code>,
+<code>’G’</code>, <code>’T’</code> i posades una a sobre de l’altra de
+manera que, per a qualsevol posició, es compleix que:</p>
+<ul>
+<li><p>en una paraula hi apareix <code>’A’</code> si i només si en
+l’altra, en la mateixa posició, hi apareix <code>’T’</code>; i</p></li>
+<li><p>en una paraula hi apareix <code>’C’</code> si i només si en
+l’altra, en la mateixa posicio, hi apareix <code>’G’</code>.</p></li>
+</ul>
+<p>Per exemple,</p>
+<div class="center">
+<table>
+<tbody>
+<tr>
+<td style="text-align: center;"><code>T</code> <code>C</code></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;"><code>A</code> <code>G</code></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>seria una cadena d’ADN, mentre que</p>
+<div class="center">
+<table>
+<tbody>
+<tr>
+<td style="text-align: center;"><code>T</code> <code>A</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;"><code>A</code> <code>C</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="center">
+<table>
+<tbody>
+<tr>
+<td style="text-align: center;"><code>T</code> <code>T</code></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;"><code>A</code> <code>C</code></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="center">
+<table>
+<tbody>
+<tr>
+<td style="text-align: center;"><code>C</code> <code>G</code></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;"><code>A</code> <code>C</code></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>no ho serien.</p>
+<p>Imaginem-nos que ens donen una cadena d’ADN incompleta, en què alguns
+dels símbols encara estan per determinar. De quines maneres es pot
+completar perquè sigui una cadena d’ADN?</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>L’entrada consisteix en diversos casos. Cada cas comença amb un
+natural
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+la longitud de les paraules. A la línia següent vénen
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+símbols <code>’A’</code>, <code>’C’</code>, <code>’G’</code>,
+<code>’T’</code> o <code>’.’</code>, sense espais en blanc entremig,
+corresponents a la primera paraula de la cadena d’ADN incompleta. A
+continuació a la línia següent vénen
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+símbols més <code>’A’</code>, <code>’C’</code>, <code>’G’</code>,
+<code>’T’</code> o <code>’.’</code>, sense espais en blanc entremig,
+corresponents a la segona paraula. Els punts ’.’ indiquen un símbol per
+determinar.</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>Per a cada cas, escriviu totes les cadenes d’ADN que es poden formar,
+ordenades de manera que les primeres paraules de les cadenes segueixin
+l’ordre lexicogràfic. Per a cada cadena, escriviu les dues paraules en
+línies diferents, seguides d’una línia en blanc. Escriviu també una
+línia amb 10 guions després de cada cas.</p>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Com es pot veure en els jocs de proves públics, és possible que algun
+cas no admeti cap solució.</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Enric Rodriguez</p>
+<p><span>Generació:</span> 2026-01-25T16:52:06.400Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

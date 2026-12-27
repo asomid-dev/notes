@@ -1,0 +1,53 @@
+<h1 id="select-from-two-sorted-arrays">Select from two sorted
+arrays</h1>
+<p>Write an efficient function</p>
+<h2 class="unnumbered" id="interface">Interface</h2>
+<table>
+<tbody>
+<tr>
+<td style="text-align: right;">C++</td>
+<td style="text-align: left;"><div class="sourceCode" id="cb1" data-language="C++" data-morekeywords="string,vector,Matriu"><pre class="sourceCode c++"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> select<span class="op">(</span><span class="dt">int</span> k<span class="op">,</span> <span class="at">const</span> vector<span class="op">&lt;</span><span class="dt">int</span><span class="op">&gt;&amp;</span> v1<span class="op">,</span> <span class="at">const</span> vector<span class="op">&lt;</span><span class="dt">int</span><span class="op">&gt;&amp;</span> v2<span class="op">);</span></span></code></pre></div></td>
+</tr>
+<tr>
+<td style="text-align: right;">Python</td>
+<td style="text-align: left;"><div class="sourceCode" id="cb2" data-language="Python"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> select(k: <span class="bu">int</span>, v1: <span class="bu">list</span>[<span class="bu">int</span>], v2: <span class="bu">list</span>[<span class="bu">int</span>]) <span class="op">-&gt;</span> <span class="bu">int</span>:</span></code></pre></div></td>
+</tr>
+</tbody>
+</table>
+<p>that returns the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>-th
+largest of all the elements contained in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">v1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">v2</annotation></semantics></math>,
+taking into account repeated elements. For instance, if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">v1</annotation></semantics></math>
+contains a 5 and a 7, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">v2</annotation></semantics></math>
+only contains a 5, then a call to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>e</mi><mi>l</mi><mi>e</mi><mi>c</mi><mi>t</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>v</mi><mn>1</mn><mo>,</mo><mi>v</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">select(1, v1, v2)</annotation></semantics></math>
+should return 5, a call to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>e</mi><mi>l</mi><mi>e</mi><mi>c</mi><mi>t</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mi>v</mi><mn>1</mn><mo>,</mo><mi>v</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">select(2, v1, v2)</annotation></semantics></math>
+should also return 5, and a call to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>e</mi><mi>l</mi><mi>e</mi><mi>c</mi><mi>t</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>,</mo><mi>v</mi><mn>1</mn><mo>,</mo><mi>v</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">select(3, v1, v2)</annotation></semantics></math>
+should return 7.</p>
+<h2 class="unnumbered" id="precondition">Precondition</h2>
+<p>The vectors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">v1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">v2</annotation></semantics></math>
+are sorted in nondecreasing order. The index
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+is correct, that is, it is between 1 and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mn>1</mn><mi>.</mi><mi>s</mi><mi>i</mi><mi>z</mi><mi>e</mi><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">v1.size()</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mn>2</mn><mi>.</mi><mi>s</mi><mi>i</mi><mi>z</mi><mi>e</mi><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">v2.size()</annotation></semantics></math>.
+Therefore, at least one of the vectors is not empty.</p>
+<h2 class="unnumbered" id="observation">Observation</h2>
+<p>You only need to submit the required procedure; your main program
+will be ignored.</p>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Salvador Roura</p>
+<p><span>Generation:</span> 2026-03-10T20:11:03.374Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

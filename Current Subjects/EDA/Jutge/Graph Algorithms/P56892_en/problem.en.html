@@ -1,0 +1,31 @@
+<h1 id="the-problem-of-the-game">The problem of “the Game”</h1>
+<p>Here, you will have to solve a problem which is useful for many
+“Games” of the Algorithms course (and also the EDA course): Given an
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>×</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">n \times m</annotation></semantics></math>
+board with treasures and obstacles, we need to calculate the distance
+from each position on the board to the nearest treasure. Assume that the
+allowed movements are only horizontal and vertical, and that we cannot
+pass through any obstacle or leave the board.</p>
+<h2 class="unnumbered" id="input">Input</h2>
+<p>Input consists of several cases, each one with the sizes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+followed by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+lines with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> characters
+each: dots indicate free positions, ‘<code>T</code>’ treasures, and
+‘<code>X</code>’ obstacles. Assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>n</mi><mo>⋅</mo><mi>m</mi><mo>≤</mo><msup><mn>10</mn><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">1 \le n \cdot m \le 10^6</annotation></semantics></math>.</p>
+<h2 class="unnumbered" id="output">Output</h2>
+<p>For each case, and for each position, if it contains an obstacle,
+mark it with a -2. Otherwise, print the minimum distance to a treasure,
+or a -1 if none can be reached. Print a line with 10 dashes at the end
+of each case.</p>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Unknown<br />
+<span>Translator:</span> Salvador Roura</p>
+<p><span>Generation:</span> 2026-01-25T11:24:14.418Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

@@ -1,0 +1,61 @@
+<h1 id="rightmost-position-of-insertion">Rightmost position of
+insertion</h1>
+<p>Write an efficient function</p>
+<pre><code>    int rightmost(double x, const vector&lt;double&gt;&amp; v);</code></pre>
+<p>that returns the rightmost position where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+could be inserted in the sorted vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+(by adding one position at the end of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+and moving the necessary elements one position to the right) so that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+would remain sorted.</p>
+<p>For instance, assume that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+is 23. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>15</mn><mo>,</mo><mn>15</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>30</mn><mo>,</mo><mn>40</mn><mo>,</mo><mn>40</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[15, 15, 20, 30, 40, 40]</annotation></semantics></math>,
+then we must insert
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+at the position 3 (between 20 and 30), and the resulting
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+would be
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>15</mn><mo>,</mo><mn>15</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>30</mn><mo>,</mo><mn>40</mn><mo>,</mo><mn>40</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[15, 15, 20, 23, 30, 40, 40]</annotation></semantics></math>.
+If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>17</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>35</mn><mo>,</mo><mn>42</mn><mo>,</mo><mn>42</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[17, 23, 23, 35, 42, 42]</annotation></semantics></math>,
+then we could insert
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+at the positions 1, 2 or 3, so your function must return 3. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>9</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[3, 5, 7, 9]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+should be inserted at the position just to the right of the end of the
+vector, that is, 4. As a final example, if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>23</mn><mo>,</mo><mn>23</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[23, 23]</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+should be inserted at 2.</p>
+<h2 class="unnumbered" id="precondition">Precondition</h2>
+<p>The vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+is sorted in nondecreasing order.</p>
+<h2 class="unnumbered" id="observations">Observations</h2>
+<ul>
+<li><p>Your solution can only include the <code>vector</code>
+library.</p></li>
+<li><p>You can write and use additional functions if you need
+them.</p></li>
+<li><p>You only need to submit the required procedure; your main program
+will be ignored.</p></li>
+</ul>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Unknown<br />
+<span>Translator:</span> Salvador Roura</p>
+<p><span>Generation:</span> 2026-03-10T20:03:56.512Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

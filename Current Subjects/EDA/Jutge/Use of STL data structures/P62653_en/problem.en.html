@@ -1,0 +1,52 @@
+<h1 id="ticket-distribution">Ticket distribution</h1>
+<p>A football club does not usually have enough tickets for all its
+supporters, so some method is needed to distribute them: When a
+supporter asks for a ticket, if there is any available at that moment,
+the supporter immediately gets one. Otherwise, the supporter’s code is
+recorded. When a ticket is available, if there is no recorded code at
+that moment, the ticket is stored. Otherwise, the ticket is given to the
+supporter with the shortest code.</p>
+<p>Ties are broken as follows: A fixed word
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+is arbitrarily chosen at the beginning of the process. Then,
+lexicographical order is used among codes of length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+except that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mi>.</mi><mi>.</mi><mi>n</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">w[1..n]</annotation></semantics></math>
+is considered the first code, and the rest are considered cyclically.
+For instance, if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n = 4</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mi>.</mi><mn>.4</mn><mo stretchy="false" form="postfix">]</mo><mo>=</mo></mrow><annotation encoding="application/x-tex">w[1..4] =</annotation></semantics></math>“<code>abcd</code>”,
+then codes of length 4 are sorted in this order: “<code>abcd</code>”,
+“<code>abce</code>”, …, “<code>abcz</code>”, “<code>abda</code>”, …,
+“<code>abdz</code>”, …, “<code>zzzz</code>”, “<code>aaaa</code>”, …,
+“<code>abcc</code>”.</p>
+<p>Please write a program to distribute tickets among supporters
+according to the method just described above.</p>
+<h2 class="unnumbered" id="input">Input</h2>
+<p>Input consists of several cases. Each case begins with a string
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+made up of 10 lowercase letters, followed by several events:
+‘<code>T</code>’ for an available ticket, and ‘<code>S</code>’ for a
+supporter asking for a ticket. In the latter case follows the
+supporter’s code (a non-empty string with at most 10 lowercase letters).
+The same supporter can ask for more than one ticket. An ‘<code>E</code>’
+marks the end of the events of a case. Assume that each case has no more
+than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>5</mn></msup><annotation encoding="application/x-tex">10^5</annotation></semantics></math>
+events.</p>
+<h2 class="unnumbered" id="output">Output</h2>
+<p>For every case, print the codes of the supporters who get tickets, in
+the order in which this happens. Print two lines with final information.
+Count every supporter who unsuccessfully asked for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+tickets exactly as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+supporters who unsuccessfully asked for one ticket. Print an empty line
+after every case.</p>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Salvador Roura</p>
+<p><span>Generation:</span> 2026-01-25T11:14:46.260Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

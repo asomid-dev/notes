@@ -1,0 +1,87 @@
+<h1 id="k-th-element">K-th element</h1>
+<p>Using the definitions</p>
+<pre><code>    typedef vector&lt;int&gt; VI;
+    typedef vector&lt;VI&gt; VVI;</code></pre>
+<p>implement a function</p>
+<pre><code>    int k_esim(int k, const VVI&amp; V);</code></pre>
+<p>to return the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>-th
+global element (starting at one) of the elements in the vector of
+vectors @V@. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">n =</annotation></semantics></math>
+@V.size()@. For every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>i</mi><mo>&lt;</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">0 \le i &lt; n</annotation></semantics></math>,
+@V[i]@ is sorted increasingly. Furthermore, there are no repeated
+elements in @V@.</p>
+<p>For exemple, if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k = 5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n = 3</annotation></semantics></math>,
+and the three vectors are</p>
+<div class="NoShortVerb">
+<p><em>V</em>[0]</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">10</th>
+<th style="text-align: center;">15</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<p><em>V</em>[1]</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">-5</th>
+<th style="text-align: center;">-3</th>
+<th style="text-align: center;">12</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<p><em>V</em>[2]</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">20</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div>
+<p>then the answer is 2, which is the fifth smallest element inside all
+the vectors.</p>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><msubsup><mo>∑</mo><mn>0</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msubsup></mrow><annotation encoding="application/x-tex">m = \sum_0^{n-1}</annotation></semantics></math>
+@V[i].size()@. Assume that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+is between 1 and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+is between 2 and 500, and that some @V[i]@ can be empty. If needed, you
+can implement auxiliar procedures. Take into account that, for the
+“large” test cases,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mi mathvariant="normal">Θ</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">k = \Theta(n)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi mathvariant="normal">Θ</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">m = \Theta(n^2)</annotation></semantics></math>.
+The expected solution in this cas has cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mrow><mi mathvariant="normal">log</mi><mo>⁡</mo></mrow><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Theta(n \log n)</annotation></semantics></math>.</p>
+<h2 class="unnumbered" id="observation">Observation</h2>
+<p>You only need to submit the required procedure; your main program
+will be ignored.</p>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Unknown<br />
+<span>Translator:</span> Salvador Roura</p>
+<p><span>Generation:</span> 2026-01-25T11:17:28.736Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

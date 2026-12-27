@@ -1,0 +1,55 @@
+<h1 id="role-classification">Role classification</h1>
+<p>Simulate a server of a role-playing game for two players. Each player
+has an “elo”, which is a value larger the better is the player. Everyone
+starts with 1200 points, and nobody ever gets a lower quantity, no
+matter how many games are lost. Whenever there is a match, the winner
+gets 10 elo points, and the loser loses 10 elo points (with the
+limitation above). The elo of a player is kept when he or she
+disconnects from the server.</p>
+<p>We have these instructions:</p>
+<ul>
+<li><p>“<code>LOGIN</code>”
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+: The player
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+starts a session. Ignore it if the player is already connected.</p></li>
+<li><p>“<code>LOGOUT</code>”
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+: The player
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+closes the session. Ignore it if the player is not connected.</p></li>
+<li><p>“<code>PLAY</code>”
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>j</mi><mn>1</mn></msub><mspace width="0.5em"></mspace><msub><mi>j</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">j_1 \enspace j_2</annotation></semantics></math>
+: Indicates that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>j</mi><mn>1</mn></msub><annotation encoding="application/x-tex">j_1</annotation></semantics></math>
+has beaten
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>j</mi><mn>2</mn></msub><annotation encoding="application/x-tex">j_2</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>j</mi><mn>1</mn></msub><mo>≠</mo><msub><mi>j</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">j_1 \ne j_2</annotation></semantics></math>.
+Ignore it but print an error message if any of the two players is not
+connected.</p></li>
+<li><p>“<code>GET_ELO</code>”
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+: Print the player
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+(who was connected for sure previously, although now may be
+disconnected) with his or her current elo.</p></li>
+</ul>
+<h2 class="unnumbered" id="input">Input</h2>
+<p>Input consists of several instructions for at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>5</mn></msup><annotation encoding="application/x-tex">10^5</annotation></semantics></math>
+players. Each player’s name is different and made up of only lowercase
+letters.</p>
+<h2 class="unnumbered" id="output">Output</h2>
+<p>For every instruction “<code>GET_ELO</code>” (and perhaps
+“<code>PLAY</code>”) print the proper output. At the end, print an empty
+line, the word “<code>RANKING</code>”, and a ranking sorted in
+decreasing order by elo (if there is a tie, print first the
+alfabetically smallest name) with all the players ever connected to the
+server.</p>
+<h2 class="unnumbered" id="problem-information">Problem information</h2>
+<p><span>Author:</span> Unknown<br />
+<span>Translator:</span> Salvador Roura</p>
+<p><span>Generation:</span> 2026-01-25T11:05:45.497Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
