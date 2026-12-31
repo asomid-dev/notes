@@ -1,7 +1,5 @@
 # Apunts Generals de Laboratori: Sistemes Operatius (Sessions S4 a S7)
 
-Aquest document constitueix el manual integrat de desenvolupament i referència tècnica per a les sessions de laboratori **S4, S5, S6 i S7** de l'assignatura de **Sistemes Operatius (FIB - UPC)**. Cobreix des dels mecanismes de comunicació per esdeveniments (senyals) i sincronització de processos, fins a la gestió de la memòria lògica/física, estructures d'Entrada/Sortida del nucli, canalitzacions (pipes anònimes i FIFOs) i el vademècum complet de crides a sistema.
-
 ## 1. Sessió 4: Comunicació de Processos i Gestió de Senyals (Signals)
 
 Un **senyal** és una notificació asíncrona enviada pel nucli o per un altre procés per informar d'un esdeveniment per programari o de maquinari.
